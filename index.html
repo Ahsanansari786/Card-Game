@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Guess To Win</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+  body {
+    text-align: center;
+    font-family: Arial;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.image {
+    width: 33.33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    padding: 15px 30px;
+    font-size: 40px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+button {
+   padding: 10px 25px;
+   font-size: 18px;
+   background-color: black;
+   color: white;
+   cursor: pointer;
+   border-radius: 30px;
+}
+
+#output {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.message {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+}
+</style>
+<body>
+
+    <h1>Guess To Win!</h1>
+
+    <p class="message">Click each card and try your luck!</p>
+
+    <div class="container">
+
+        <div class="image" id="image1">
+            <img src="https://www.pngall.com/wp-content/uploads/4/Playing-Card-PNG-Image.png" onclick="onClick(1)" height="300px">
+        </div>
+
+        <div class="image" id="image2">
+            <img src="https://www.pngall.com/wp-content/uploads/4/Playing-Card-PNG-Image.png" onclick="onClick(2)" height="300px">
+        </div>
+
+        <div class="image" id="image3">
+            <img src="https://www.pngall.com/wp-content/uploads/4/Playing-Card-PNG-Image.png" onclick="onClick(3)" height="300px">
+        </div>
+
+        <div class="image" id="image4">
+            <img src="https://www.pngall.com/wp-content/uploads/4/Playing-Card-PNG-Image.png" onclick="onClick(4)" height="300px">
+        </div>
+
+        <div class="image" id="image5">
+            <img src="https://www.pngall.com/wp-content/uploads/4/Playing-Card-PNG-Image.png" onclick="onClick(5)" height="300px">
+        </div>
+
+        <div class="image" id="image6">
+            <img src="https://www.pngall.com/wp-content/uploads/4/Playing-Card-PNG-Image.png" onclick="onClick(6)" height="300px">
+        </div>
+
+    </div>
+
+    <p id="output"></p>
+
+    <button onclick="resetGame()">Reset Game 🔄️</button>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
